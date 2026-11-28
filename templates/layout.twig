@@ -2,7 +2,7 @@
 <html lang="{{ conf.lang }}" dir="{{ lang.direction }}">
 <head>
     <meta charset="utf-8"/>
-    <title>{{ TPL.tpl_pagetitle() }} [{{ conf.title|striptags }}]</title>
+    <title>{{ TPL.tpl_pagetitle()|raw }} [{{ conf.title|striptags }}]</title>
 
     {{ TPL.tpl_metaheaders|raw }}
 
